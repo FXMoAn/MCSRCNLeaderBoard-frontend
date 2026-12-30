@@ -73,7 +73,7 @@
           >
           <a
             class="pill-btn"
-            href="https://wiki.mcspeedrun.cn"
+            href="/rules/mcsr-rules-zh-cn.pdf"
             target="_blank"
             rel="noopener noreferrer"
             >规则</a
